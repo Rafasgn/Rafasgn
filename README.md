@@ -15,4 +15,4 @@ Trabalho com sistemas de missão crítica em produção: hoje no **NucleOS**, pl
 **[PedidoSync](https://github.com/Rafasgn/PedidoSync)**: integração de pedidos e estoque entre ERP e loja virtual em **.NET 10**, com arquitetura em camadas e testes xUnit. Próximos passos: EF Core + PostgreSQL, API, mensageria com RabbitMQ e CI com GitHub Actions.
 
 ### Contato
-[LinkedIn](COLE_AQUI) · rafasgn@hotmail.com
+[LinkedIn](https://www.linkedin.com/in/rafael-nascimento-developer/) · rafasgn@hotmail.com
